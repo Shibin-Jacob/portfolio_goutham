@@ -39,7 +39,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           rel="stylesheet"
         />
       </head>
-      <body className="bg-light-surface text-light-on-surface font-body antialiased">
+      <body
+        suppressHydrationWarning
+        className="bg-light-surface text-light-on-surface font-body antialiased"
+      >
         {children}
       </body>
     </html>
