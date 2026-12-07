@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 
+const CONTACT_EMAIL = "goutham@gmail.com";
 const DISCIPLINES = ["Graphic Design & Carousels", "Motion Graphics"];
 
 export function ContactForm() {
@@ -11,10 +12,7 @@ export function ContactForm() {
   const [selectedDisciplines, setSelectedDisciplines] = useState<string[]>([
     "Graphic Design & Carousels",
   ]);
-  const [status, setStatus] = useState<{
-    type: "idle" | "submitting" | "success" | "error";
-    message?: string;
-  }>({ type: "idle" });
+  const [submitted, setSubmitted] = useState(false);
 
   const toggleDiscipline = (discipline: string) => {
     setSelectedDisciplines((prev) =>
@@ -24,50 +22,23 @@ export function ContactForm() {
     );
   };
 
-  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setStatus({ type: "submitting" });
 
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name,
-          email,
-          disciplines: selectedDisciplines,
-          brief,
-        }),
-      });
-      const data = (await res.json()) as {
-        ok?: boolean;
-        message?: string;
-        error?: string;
-      };
+    const disciplinesText =
+      selectedDisciplines.length > 0
+        ? selectedDisciplines.join(", ")
+        : "General Inquiry";
 
-      if (!res.ok || !data.ok) {
-        setStatus({
-          type: "error",
-          message: data.error ?? "Something went wrong. Please try again.",
-        });
-        return;
-      }
+    const subject = encodeURIComponent(
+      `Portfolio Inquiry from ${name.trim()} — ${disciplinesText}`
+    );
+    const body = encodeURIComponent(
+      `Name: ${name.trim()}\nEmail: ${email.trim()}\nDiscipline: ${disciplinesText}\n\nProject Brief:\n${brief.trim()}`
+    );
 
-      setStatus({
-        type: "success",
-        message:
-          data.message ??
-          "Got it — thanks for reaching out! Goutham will get back to you soon.",
-      });
-      setName("");
-      setEmail("");
-      setBrief("");
-    } catch {
-      setStatus({
-        type: "error",
-        message: "Network error. Please try again.",
-      });
-    }
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+    setSubmitted(true);
   };
 
   return (
@@ -142,24 +113,16 @@ export function ContactForm() {
       </label>
 
       <div className="flex flex-col justify-between gap-4 pt-2 sm:flex-row sm:items-center">
-        {status.type === "success" && (
+        {submitted && (
           <p className="font-body text-body-md text-light-primary" role="status">
-            {status.message}
-          </p>
-        )}
-        {status.type === "error" && (
-          <p className="font-body text-body-md text-light-error" role="alert">
-            {status.message}
+            Opening your mail app to send the brief to Goutham.
           </p>
         )}
         <button
           type="submit"
-          disabled={status.type === "submitting"}
-          className="ml-auto inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-light-primary px-6 py-3 text-light-on-primary transition-all duration-state-change hover:bg-light-secondary active:scale-98 disabled:opacity-60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary sm:w-auto"
+          className="ml-auto inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-light-primary px-6 py-3 text-light-on-primary transition-all duration-state-change hover:bg-light-secondary active:scale-98 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary sm:w-auto"
         >
-          <span className="font-label text-label-lg">
-            {status.type === "submitting" ? "Sending..." : "Send Project Brief"}
-          </span>
+          <span className="font-label text-label-lg">Send Project Brief</span>
         </button>
       </div>
     </form>

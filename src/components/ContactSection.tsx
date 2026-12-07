@@ -4,9 +4,14 @@ import { ContactForm } from "./ContactForm";
 import { Reveal } from "./Reveal";
 
 const SOCIAL_LINKS = [
-  { label: "Behance", href: "https://www.behance.net" },
-  { label: "LinkedIn", href: "https://www.linkedin.com" },
-  { label: "Instagram", href: "https://www.instagram.com" },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/goutham-krishna-ak-a4aaa033b/",
+  },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/gouthhamm.qs/",
+  },
 ];
 
 export function ContactSection() {
