@@ -1,0 +1,182 @@
+{
+  "categories": [
+    {
+      "id": "graphic",
+      "title": "Graphic Design",
+      "label": "Graphic Design",
+      "subtitle": "Swipeable Instagram carousels, editorial posters, and social graphics",
+      "icon": "palette"
+    },
+    {
+      "id": "motion",
+      "title": "Motion Graphics",
+      "label": "Motion Graphics",
+      "subtitle": "Personal motion experiments, keyframe timing, and kinetic studies",
+      "icon": "animation"
+    }
+  ],
+  "items": [
+    {
+      "id": "stop-using-chatgpt",
+      "page-no": 1,
+      "category": "graphic",
+      "year": "2026",
+      "title": "Stop Using ChatGPT for Everything — AI Tools Carousel",
+      "description": "A 5-slide educational Instagram carousel for @fathimashirin.ai highlighting specialized AI tools—Perplexity for research, Cursor for coding, and ElevenLabs for voiceovers—framed with a bold hook cover and save/follow CTA.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/chatgpt-alternatives/01-cover.jpg",
+      "alt": "Stop using ChatGPT for Everything! — Cover Slide"
+    },
+    {
+      "id": "stop-using-chatgpt",
+      "page-no": 2,
+      "category": "graphic",
+      "year": "2026",
+      "title": "Stop Using ChatGPT for Everything — AI Tools Carousel",
+      "description": "A 5-slide educational Instagram carousel for @fathimashirin.ai highlighting specialized AI tools—Perplexity for research, Cursor for coding, and ElevenLabs for voiceovers—framed with a bold hook cover and save/follow CTA.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/chatgpt-alternatives/02-perplexity.jpg",
+      "alt": "For Research — Use Perplexity (www.perplexity.ai)"
+    },
+    {
+      "id": "stop-using-chatgpt",
+      "page-no": 3,
+      "category": "graphic",
+      "year": "2026",
+      "title": "Stop Using ChatGPT for Everything — AI Tools Carousel",
+      "description": "A 5-slide educational Instagram carousel for @fathimashirin.ai highlighting specialized AI tools—Perplexity for research, Cursor for coding, and ElevenLabs for voiceovers—framed with a bold hook cover and save/follow CTA.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/chatgpt-alternatives/03-cursor.jpg",
+      "alt": "For Coding — Use Cursor (www.cursor.ai)"
+    },
+    {
+      "id": "stop-using-chatgpt",
+      "page-no": 4,
+      "category": "graphic",
+      "year": "2026",
+      "title": "Stop Using ChatGPT for Everything — AI Tools Carousel",
+      "description": "A 5-slide educational Instagram carousel for @fathimashirin.ai highlighting specialized AI tools—Perplexity for research, Cursor for coding, and ElevenLabs for voiceovers—framed with a bold hook cover and save/follow CTA.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/chatgpt-alternatives/04-elevenlabs.jpg",
+      "alt": "For Voiceovers — Use ElevenLabs (www.elevenlabs.io)"
+    },
+    {
+      "id": "stop-using-chatgpt",
+      "page-no": 5,
+      "category": "graphic",
+      "year": "2026",
+      "title": "Stop Using ChatGPT for Everything — AI Tools Carousel",
+      "description": "A 5-slide educational Instagram carousel for @fathimashirin.ai highlighting specialized AI tools—Perplexity for research, Cursor for coding, and ElevenLabs for voiceovers—framed with a bold hook cover and save/follow CTA.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/chatgpt-alternatives/05-cta.jpg",
+      "alt": "Found this helpful? Save & Follow @fathimashirin.ai"
+    },
+    {
+      "id": "claude-slides",
+      "page-no": 1,
+      "category": "graphic",
+      "year": "2026",
+      "title": "How To Make Slides Using Claude — Step-by-Step Guide",
+      "description": "A 7-slide step-by-step Instagram tutorial carousel for @fathimashirin.ai walking through creating a custom presentation skill in Claude—from opening Customize to pasting skill instructions.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/claude-slides/01-cover.webp",
+      "alt": "How To Make Slides Using Claude — Cover Slide"
+    },
+    {
+      "id": "claude-slides",
+      "page-no": 2,
+      "category": "graphic",
+      "year": "2026",
+      "title": "How To Make Slides Using Claude — Step-by-Step Guide",
+      "description": "A 7-slide step-by-step Instagram tutorial carousel for @fathimashirin.ai walking through creating a custom presentation skill in Claude—from opening Customize to pasting skill instructions.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/claude-slides/02-step1.webp",
+      "alt": "Step 1: Open Claude"
+    },
+    {
+      "id": "claude-slides",
+      "page-no": 3,
+      "category": "graphic",
+      "year": "2026",
+      "title": "How To Make Slides Using Claude — Step-by-Step Guide",
+      "description": "A 7-slide step-by-step Instagram tutorial carousel for @fathimashirin.ai walking through creating a custom presentation skill in Claude—from opening Customize to pasting skill instructions.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/claude-slides/03-step2.webp",
+      "alt": "Step 2: Go to Customize"
+    },
+    {
+      "id": "claude-slides",
+      "page-no": 4,
+      "category": "graphic",
+      "year": "2026",
+      "title": "How To Make Slides Using Claude — Step-by-Step Guide",
+      "description": "A 7-slide step-by-step Instagram tutorial carousel for @fathimashirin.ai walking through creating a custom presentation skill in Claude—from opening Customize to pasting skill instructions.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/claude-slides/04-step3.webp",
+      "alt": "Step 3: Select Skill"
+    },
+    {
+      "id": "claude-slides",
+      "page-no": 5,
+      "category": "graphic",
+      "year": "2026",
+      "title": "How To Make Slides Using Claude — Step-by-Step Guide",
+      "description": "A 7-slide step-by-step Instagram tutorial carousel for @fathimashirin.ai walking through creating a custom presentation skill in Claude—from opening Customize to pasting skill instructions.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/claude-slides/05-step4.webp",
+      "alt": "Step 4: Choose create Skill"
+    },
+    {
+      "id": "claude-slides",
+      "page-no": 6,
+      "category": "graphic",
+      "year": "2026",
+      "title": "How To Make Slides Using Claude — Step-by-Step Guide",
+      "description": "A 7-slide step-by-step Instagram tutorial carousel for @fathimashirin.ai walking through creating a custom presentation skill in Claude—from opening Customize to pasting skill instructions.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/claude-slides/06-step5.webp",
+      "alt": "Step 5: Pick Write skill instructions"
+    },
+    {
+      "id": "claude-slides",
+      "page-no": 7,
+      "category": "graphic",
+      "year": "2026",
+      "title": "How To Make Slides Using Claude — Step-by-Step Guide",
+      "description": "A 7-slide step-by-step Instagram tutorial carousel for @fathimashirin.ai walking through creating a custom presentation skill in Claude—from opening Customize to pasting skill instructions.",
+      "badge": "Social Media Carousel",
+      "file": "graphic/claude-slides/07-step6.webp",
+      "alt": "Step 6: Paste Skill Prompt"
+    },
+    {
+      "id": "this-is-kgptc",
+      "category": "graphic",
+      "year": "2026",
+      "title": "This Is KGPTC — Campus Editorial Poster",
+      "description": "A standalone editorial poster combining display serif typography layered behind the skyline and clouds with warm heritage campus photography for Kerala Government Polytechnic College (www.kgptc.com).",
+      "badge": "Poster Design",
+      "file": "graphic/this-is-kgptc.jpg",
+      "alt": "This Is KGPTC — Campus Editorial Poster"
+    },
+    {
+      "id": "motion-study-01",
+      "category": "motion",
+      "year": "2026",
+      "title": "Motion Design Experiment I",
+      "description": "A quick motion study testing keyframe pacing, smooth easing, and clean transitions.",
+      "badge": "Motion Study",
+      "file": "motion/project-7.mp4",
+      "alt": "Motion Design Experiment I"
+    },
+    {
+      "id": "motion-study-02",
+      "category": "motion",
+      "year": "2026",
+      "title": "Motion Design Experiment II",
+      "description": "A personal motion practice piece built around rhythm, timing, and fluid movement.",
+      "badge": "Motion Study",
+      "file": "motion/project-9.mp4",
+      "alt": "Motion Design Experiment II"
+    }
+  ]
+}
